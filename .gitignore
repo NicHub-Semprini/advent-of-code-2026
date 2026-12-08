@@ -1,0 +1,4 @@
+.idea/
+src/**/*.txt
+out
+*.iml
